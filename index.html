@@ -342,7 +342,7 @@ footer .container{display:flex;justify-content:space-between;gap:20px}
 <footer><div class="container"><span>© 2026 Mayank Manjhi</span><span>AI/ML Engineer • GenAI • MLOps</span></div></footer>
 </body>
 </html>
-<!-- Floating Chatbot Button & Popup Window -->
+<!-- Floating Chatbot Button & Popup Window (No Full-View Link) -->
 <style>
   #bot-fab {
     position: fixed;
@@ -403,23 +403,6 @@ footer .container{display:flex;justify-content:space-between;gap:20px}
     border-bottom: 1px solid #334155;
   }
 
-  #bot-modal-actions {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-
-  #bot-open-tab {
-    color: #93c5fd;
-    font-size: 12px;
-    font-weight: 500;
-    text-decoration: none;
-  }
-
-  #bot-open-tab:hover {
-    text-decoration: underline;
-  }
-
   #bot-close {
     background: transparent;
     border: none;
@@ -455,10 +438,7 @@ footer .container{display:flex;justify-content:space-between;gap:20px}
 <div id="bot-modal" role="dialog" aria-label="AI Chatbot Window">
   <div id="bot-modal-header">
     <span>News Classifier &amp; AI</span>
-    <div id="bot-modal-actions">
-      <a id="bot-open-tab" href="https://nlp-news-classification-ubsqs7dw33hgiav83epj6q.streamlit.app/" target="_blank" rel="noopener noreferrer">Full view ↗</a>
-      <button id="bot-close" aria-label="Close chat">&times;</button>
-    </div>
+    <button id="bot-close" aria-label="Close chat">&times;</button>
   </div>
   <iframe
     id="bot-iframe"
